@@ -1,0 +1,9 @@
+# 防止误提交用户配置文件
+config.json
+*.key
+*.pem
+.env
+
+# 运行时产物不纳入版本管理
+__pycache__/
+*.pyc
